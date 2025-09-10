@@ -1,0 +1,46 @@
+body {
+    background-color: bisque;
+}
+
+.grid {
+    position: absolute;
+    height: 300px;
+    width: 560px;
+    margin-top: 200px;
+    background-color: rgb(229, 232, 234);
+    border: dotted 1px black;
+}
+
+#score {
+
+    text-align: center;
+    margin-top: 6px;
+    height: 70px;
+    width: 200px;
+    border: solid 2px;
+    border-radius: 10px;
+    background-color: rgb(245, 209, 165);
+    color: rgb(36, 36, 36);
+}
+
+.user {
+    position: absolute;
+    width: 100px;
+    height: 20px;
+    background-color: red;
+}
+
+.ball {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: rgb(2, 4, 169);
+}
+
+.block {
+    position: absolute;
+    width: 100px;
+    height: 20px;
+    background-color: gold;
+}
